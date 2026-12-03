@@ -446,6 +446,35 @@ header {
   background: var(--ink);
 }
 
+.editorial-mention {
+  margin: -18px 0 42px;
+  padding: 20px 24px;
+  border-left: 3px solid var(--gold);
+  background: rgba(199,161,90,.06);
+}
+.editorial-mention .meta {
+  color: var(--gold-light);
+  font-size: .7rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.editorial-mention p {
+  color: var(--ivory);
+  font-size: .88rem;
+  line-height: 1.65;
+}
+.editorial-mention a {
+  color: var(--gold-light);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.editorial-mention a:hover,
+.editorial-mention a:focus-visible {
+  color: #fff;
+}
+
 .article-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -824,6 +853,11 @@ footer {
         </div>
         <p>Explore published analysis alongside the upcoming editorial roadmap. Each live guide addresses practical financing questions, with transparent assumptions and links to the free Leva calculator.</p>
       </div>
+
+      <aside class="editorial-mention" aria-label="Published editorial contribution">
+        <div class="meta">Published in CRE News Today · December 2, 2026</div>
+        <p>Leva Ventures contributed a hypothetical refinancing analysis showing why an $8 million commercial property could still face a $1.09 million cash shortfall at maturity. <a href="https://crenewstoday.com/news/an-8-million-property-can-still-have-a-1-09-million-refinance-gap">Read the published editorial</a>.</p>
+      </aside>
 
       <div class="article-grid" id="article-grid">
         <article class="article-card" data-category="real-estate">
